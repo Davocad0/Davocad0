@@ -9,7 +9,7 @@ Estudio Ingeniería de Sistemas en UNIFRANZ, en Santa Cruz de la Sierra, Bolivia
 | Proyecto | Qué es | Para verlo |
 |---|---|---|
 | 🎮 **ZUMBIDO** | Juego de terror en primera persona, con cooperativo en línea para dos. Next.js, React y Phaser | [Jugar](https://zumbido.onrender.com) · [Código](https://github.com/Davocad0/zumbido) |
-| ☕ **Music Star Coffee** | Carta web para pedir desde el celular. HTML, CSS y JavaScript, sin frameworks | [Abrir](https://music-star-coffee.pages.dev) · [Código](https://github.com/Davocad0/music-star-coffee) |
+| ☕ **Music Star Coffee** | Sistema de pedidos para una cafetería: carta web, pantalla para quien atiende y base de datos en PostgreSQL, con 52 pruebas automáticas. JavaScript, sin frameworks. La carta está publicada; el registro de pedidos aún no se usa con clientes | [Abrir](https://music-star-coffee.pages.dev) · [Código](https://github.com/Davocad0/music-star-coffee) |
 | 📡 **Mini-NOC** | Monitor de red que avisa cuando un destino se cae o se recupera. Python | [Código](https://github.com/Davocad0/mini-noc) |
 | 🛵 **MDR Market** | App de delivery hecha por un equipo de 4. Desarrollé el pago con QR, el chat del pedido, los cupones y las notificaciones. Laravel y Flutter | [Mis 19 pull requests](https://github.com/RaschifDaguer/MDRmarket_2.0/pulls?q=is%3Apr+author%3ADavocad0+is%3Amerged) |
 
